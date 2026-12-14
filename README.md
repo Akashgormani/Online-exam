@@ -1,6 +1,12 @@
-# ExamKit
+# ExamKit · Timed online practice exams
 
-A responsive practice exam built with HTML, CSS and vanilla JavaScript. Choose Mathematics, Science, Geography, History, English or Technology. Each subject has five questions with randomized question and answer order.
+[![Visit AI Builzone](https://img.shields.io/badge/AI_Builzone-Visit_website-6243e8)](https://aibuilzone.top/?utm_source=github&utm_medium=referral&utm_campaign=online-exam&utm_content=readme_badge) ![Vanilla JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-f7df1e)
+
+Choose a subject, set a timer and take a five-question exam. Get your score immediately, review missed answers and retry with shuffled questions.
+
+[Download ExamKit](https://github.com/Akashgormani/Online-exam/releases/latest) · [Run locally](#run) · [Customize questions](#customize)
+
+The 30 questions cover Mathematics, Science, Geography, History, English and Technology. The app uses plain HTML, CSS and JavaScript.
 
 ## Run
 
@@ -21,3 +27,7 @@ Edit `questions.js` to change the bank. Each entry contains a prompt, the correc
 ## Scope
 
 For self-study. Answers, timing and grading run in the browser and can be inspected or modified. There is no central gradebook, authentication or proctoring.
+
+---
+
+Building your own learning app? [Explore AI tools at AI Builzone](https://aibuilzone.top/?utm_source=github&utm_medium=referral&utm_campaign=online-exam&utm_content=readme_footer).
